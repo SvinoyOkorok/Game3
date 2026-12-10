@@ -569,29 +569,9 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2091131531232905523, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
-      propertyPath: m_Interpolate
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2091131531232905523, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
-      propertyPath: m_CollisionDetection
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 5230800425881498380, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 5364353977681723597, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5364353977681723597, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5364353977681723597, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5364353977681723597, guid: 95d6e2a071b27c744b20db60da5e26e2, type: 3}
       propertyPath: m_LocalPosition.x
