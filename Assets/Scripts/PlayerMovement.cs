@@ -8,14 +8,14 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        HandleMovement();
+        ReadMovementInput();
     }
 
     private void FixedUpdate()
     {
         rb.linearVelocity = direction * moveSpeed;
     }
-    private void HandleMovement()
+    private void ReadMovementInput()
     {
         float x = Input.GetAxisRaw("Horizontal");
         float y = Input.GetAxisRaw("Vertical");
