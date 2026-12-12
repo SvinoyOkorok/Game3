@@ -256,6 +256,7 @@ GameObject:
   - component: {fileID: 1608212267292585104}
   - component: {fileID: 7816771869709546278}
   - component: {fileID: 4826723433242882557}
+  - component: {fileID: 8906099228190957864}
   m_Layer: 0
   m_Name: WeaponPivot
   m_TagString: Untagged
@@ -350,3 +351,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2bd3eb9883a01b4dbbd3939fb3fc8ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAim
+  aim: {fileID: 3715263950450841233, guid: cba2f1051d7bed4439fd78c8e0d79b43, type: 3}
+--- !u!114 &8906099228190957864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6560765957030999469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 247433fa18e984f468a7b485081b629f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
+  bulletPrefab: {fileID: 4285605590437779951, guid: 5a8351c70c9f8f548a066a04c7d80ba5, type: 3}
+  firePoint: {fileID: 8648188415307006254}
+  fireRate: 3
