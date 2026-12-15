@@ -392,6 +392,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Obstacle (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7436153275842103545, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
+      propertyPath: m_TagString
+      value: Environment
+      objectReference: {fileID: 0}
     - target: {fileID: 8670989580986953323, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
       propertyPath: m_LocalPosition.x
       value: 10.65
@@ -498,6 +502,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Obstacle (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 7436153275842103545, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
+      propertyPath: m_TagString
+      value: Environment
+      objectReference: {fileID: 0}
     - target: {fileID: 8670989580986953323, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.8999996
@@ -559,6 +567,10 @@ PrefabInstance:
     - target: {fileID: 7436153275842103545, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
       propertyPath: m_Name
       value: Obstacle (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7436153275842103545, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
+      propertyPath: m_TagString
+      value: Environment
       objectReference: {fileID: 0}
     - target: {fileID: 8670989580986953323, guid: 8a9f83cad5df6614c9cae54d3984fc14, type: 3}
       propertyPath: m_LocalPosition.x
@@ -679,6 +691,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 579452397686458418, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
+      propertyPath: m_TagString
+      value: Environment
+      objectReference: {fileID: 0}
     - target: {fileID: 661572423374803483, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
       propertyPath: m_Name
       value: Arena
@@ -722,6 +738,18 @@ PrefabInstance:
     - target: {fileID: 1061939672400923836, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2122576153461253925, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
+      propertyPath: m_TagString
+      value: Environment
+      objectReference: {fileID: 0}
+    - target: {fileID: 2943728577656228734, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
+      propertyPath: m_TagString
+      value: Environment
+      objectReference: {fileID: 0}
+    - target: {fileID: 6312620671329328031, guid: 37faa51e2a69e504c8f89c97e9291cc7, type: 3}
+      propertyPath: m_TagString
+      value: Environment
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

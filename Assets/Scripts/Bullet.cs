@@ -16,4 +16,12 @@ public class Bullet : MonoBehaviour
     {
         rb.linearVelocity = direction.normalized * speed;
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if(collision.CompareTag("Environment"))
+        {
+            Destroy(gameObject);
+        }
+    }
 }
