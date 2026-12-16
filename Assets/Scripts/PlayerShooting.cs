@@ -3,11 +3,11 @@ using UnityEngine;
 
 public class PlayerShooting : MonoBehaviour
 {
-    [SerializeField] private Bullet bulletPrefab;
     [SerializeField] private Transform firePoint;
     [SerializeField] private float fireRate = 3f;
     [SerializeField] private int maxAmmo = 5;
     [SerializeField] private int currentAmmo;
+    [SerializeField] private BulletPool bulletPool;
     private float reloadTime = 1.5f;
     private bool isReloading;
     private float nextShootInterval;
@@ -32,7 +32,10 @@ public class PlayerShooting : MonoBehaviour
     {
         if(Input.GetMouseButton(0) && isCanShoot && !isReloading)
         {
-            Bullet bullet = Instantiate(bulletPrefab, firePoint.position, firePoint.rotation);
+            Bullet bullet = bulletPool.GetBullet();
+            bullet.transform.position = firePoint.position;
+            bullet.transform.rotation = firePoint.rotation;
+            bullet.gameObject.SetActive(true);
             bullet.Initialize(firePoint.transform.right);
             isCanShoot = false;
             StartCoroutine(NextShootCoroutine());
