@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 
@@ -9,14 +10,20 @@ public class PlayerShooting : MonoBehaviour
     [SerializeField] private int currentAmmo;
     [SerializeField] private BulletPool bulletPool;
     private float reloadTime = 1.5f;
+    private float reloadTimer;
     private bool isReloading;
     private float nextShootInterval;
     private bool isCanShoot = true;
+    public event Action<int, int> OnAmmoChanged;
+    public event Action<bool> OnReloadStateChanged;
+    public float ReloadProgress => (reloadTime - reloadTimer) / reloadTime;
 
     private void Start()
     {
         nextShootInterval = 1 / fireRate;
         currentAmmo = maxAmmo;
+        reloadTimer = reloadTime;
+        OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
     }
 
     private void Update()
@@ -25,7 +32,13 @@ public class PlayerShooting : MonoBehaviour
         if(Input.GetKeyDown(KeyCode.R) && !isReloading && currentAmmo != maxAmmo)
         {
             Reload();
-        } 
+        }
+        
+        if(isReloading)
+        {
+            UpdateReloadTimer();
+        }
+
     }
 
     private void Shooting()
@@ -40,6 +53,7 @@ public class PlayerShooting : MonoBehaviour
             isCanShoot = false;
             StartCoroutine(NextShootCoroutine());
             currentAmmo--;
+            OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
             if(currentAmmo <= 0 && !isReloading)
             {
                 Reload();
@@ -57,14 +71,20 @@ public class PlayerShooting : MonoBehaviour
     {
         isReloading = true;
         isCanShoot = false;
-        StartCoroutine(ReloadCoroutine());
+        OnReloadStateChanged?.Invoke(isReloading);
     }
 
-    private IEnumerator ReloadCoroutine()
+    private void UpdateReloadTimer()
     {
-        yield return new WaitForSeconds(reloadTime);
-        isReloading = false;
-        isCanShoot = true;
-        currentAmmo = maxAmmo;
+        reloadTimer -= Time.deltaTime;
+        if(reloadTimer <= 0)
+        {
+            isReloading = false;
+            isCanShoot = true;
+            reloadTimer = reloadTime;
+            currentAmmo = maxAmmo;
+            OnReloadStateChanged?.Invoke(isReloading);
+            OnAmmoChanged?.Invoke(currentAmmo, maxAmmo);
+        }
     }
 }
