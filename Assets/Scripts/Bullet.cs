@@ -3,9 +3,9 @@ using UnityEngine;
 public class Bullet : MonoBehaviour
 {
     [SerializeField] private float speed = 40f;
-    [SerializeField] private float damage = 5f;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private float lifeTime = 2f;
+    private float damage = 1f;
      private float lifeTimer;
     private BulletPool pool;
 
@@ -37,6 +37,11 @@ public class Bullet : MonoBehaviour
     {
         if(collision.CompareTag("Environment"))
         {
+            ReturnToPool();
+        }
+        if(collision.CompareTag("Enemy"))
+        {
+            collision.GetComponent<Enemy>().TakeDamage(damage);
             ReturnToPool();
         }
     }
