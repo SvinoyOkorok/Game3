@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyHP: 10
   enemyDamage: 20
-  enemySpeed: 3
+  enemySpeed: 2
   enemyPrefab: {fileID: 802444046782004487, guid: 796f0b1785ab685458cc882d56a2bdf7, type: 3}
