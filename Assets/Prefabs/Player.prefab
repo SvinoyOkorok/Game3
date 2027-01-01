@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 9001872852827653308}
   - component: {fileID: 503286407367721069}
+  - component: {fileID: 2999248606536422225}
   m_Layer: 0
   m_Name: PlayerVisual
   m_TagString: Untagged
@@ -91,6 +92,20 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2999248606536422225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 318945754935232214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 889e737d344c73f41bb1f72322048592, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerVisual
+  playerHealth: {fileID: 4790064640607427687}
+  spriteRenderer: {fileID: 503286407367721069}
 --- !u!1 &2495589485740357442
 GameObject:
   m_ObjectHideFlags: 0
@@ -134,6 +149,7 @@ GameObject:
   - component: {fileID: 2091131531232905523}
   - component: {fileID: 4284542438373381422}
   - component: {fileID: 8781703748231906977}
+  - component: {fileID: 4790064640607427687}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -245,6 +261,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   moveSpeed: 5
   rb: {fileID: 2091131531232905523}
+--- !u!114 &4790064640607427687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5230800425881498380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d4c7e925d6c9ba4d8d030bb54442651, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
+  invulnerableTime: 1
 --- !u!1 &6560765957030999469
 GameObject:
   m_ObjectHideFlags: 0
